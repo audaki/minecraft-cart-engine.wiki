@@ -8,3 +8,4 @@
   * Tripwire Hooks occasionally don't activate
   * Detector Rails occasionally don't activate
  
+**This list describes issues happening without this mod in unmodded Minecraft**
