@@ -6,8 +6,8 @@ By BeardedThorgi
 
  
 
-    30 Powered Rails on a flat surface to get maximum speed and momentum
-    3 consecutive Powered Rails after 35 normal rails (so the 36th, 37th, and 38th blocks get Powered Rails) to maintain maximum speed forever
+30 Powered Rails on a flat surface to get maximum speed and momentum
+3 consecutive Powered Rails after 35 normal rails (so the 36th, 37th, and 38th blocks get Powered Rails) to maintain maximum speed forever
 
  
 
