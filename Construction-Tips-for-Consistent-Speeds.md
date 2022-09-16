@@ -28,4 +28,4 @@ Regarding slowdowns for a city: You can place: - Slopes - Curves - Detector Rail
 
 And all of these elements cause a (temporary) slowdown to 9.4 m/s around them (it slows down but keeps hidden momentum which it uses to later accelerate again)
 
-And I have to agree, great idea BeardedThorgi - a single unpowered rail is a great idea to really slow down your cart when you had maximum speed/momentum before because it removes speed and momentum.
+And I have to agree, great idea BeardedThorgi - a single unpowered rail is a great idea to really slow down your cart when you had maximum speed/momentum before because it removes speed **AND** momentum at the same time.
