@@ -1,6 +1,11 @@
-Questions: "how many rails do I need to slow the speed? is it possible to maintain a slower speed through cities for example, and then increase it again? How many normal rails can you have between powered rails to maintain top speed? How many powered rails do you need to have in a row to keep that top speed?"
+### Questions by bcknd
 
-By BeardedThorgi:
+* how many rails do I need to slow the speed?
+* is it possible to maintain a slower speed through cities for example, and then increase it again?
+* How many normal rails can you have between powered rails to maintain top speed?
+* How many powered rails do you need to have in a row to keep that top speed?
+
+### Answer By BeardedThorgi
 
 [..] I had the same questions, I did a bunch of testing and the TL;DR is:
 
@@ -13,9 +18,7 @@ Over short runs (200-300 blocks), doing the standard Minecraft 1 powered rail af
 
 For slowing down, an unpowered powered rail while at full speed won't actually stop you, but slows you down a ton. I tried doing an unpowered powered rail, a normal rail, a powered powered rail, and then did the normal Minecraft 1 powered rail after 37 normal rails and kept a medium, Vanilla-like speed. You could play around with inclines if you didn't want such an abrupt slowdown though. Hope all this helps.
 
-
-
-Addendum by audaki
+### Addendum by audaki
 
 Hey, you mean 3 powered rails, 35 normal rails, and then again 3 powered rails and then again 35 normal rails, and so on and so forth, right?
 
@@ -25,5 +28,4 @@ Regarding slowdowns for a city: You can place: - Slopes - Curves - Detector Rail
 
 And all of these elements cause a (temporary) slowdown to 9.4 m/s around them (it slows down but keeps hidden momentum which it uses to later accelerate again)
 
-And I have to agree, great idea @BeardedThorgi - a single unpowered rail is a great idea to really slow down your cart when you had maximum speed/momentum before because it removes speed and momentum.
-
+And I have to agree, great idea BeardedThorgi - a single unpowered rail is a great idea to really slow down your cart when you had maximum speed/momentum before because it removes speed and momentum.
