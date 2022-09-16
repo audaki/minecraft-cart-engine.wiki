@@ -22,7 +22,7 @@ For slowing down, an unpowered powered rail while at full speed won't actually s
 
 Hey, you mean 3 powered rails, 35 normal rails, and then again 3 powered rails and then again 35 normal rails, and so on and so forth, right?
 
-That sounds about right. The maximum speed of 34 m/s skips every second block with a 70% chance and to account for this when you hit a powered rail you get an additional boost of 70%. So when your speed is over 20 m/s it's a good idea to put at least 2 in powered rails if you want a more consistent experience. Since you have 3 in a row this is even better. The cart will nearly always hit 2 of these powered rails with 34m/s (in rare occasions it will only hit a single powered rail of the 3).
+That sounds about right. The maximum speed of 34 m/s skips every second block with a 70% chance and to account for this when you hit a powered rail you get an additional boost of 70%. So when your speed is over 20 m/s it's a good idea to put at least 2 powered rails in a row every time if you want a more consistent experience. Since you have 3 in a row this is even better. The cart will nearly always hit 2 of these powered rails with 34m/s (in rare occasions it will only hit a single powered rail of the 3).
 
 Regarding slowdowns for a city: You can place: - Slopes - Curves - Detector Rails
 
