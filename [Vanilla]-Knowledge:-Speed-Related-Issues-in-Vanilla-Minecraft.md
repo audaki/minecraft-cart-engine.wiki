@@ -1,3 +1,5 @@
+**## This wiki page is only valid up to v3.1.1 and Minecraft 1.21.2**
+
 This list describes issues happening **without this mod** in unmodded Minecraft
 
 * Speed over 10m/s (more than 0.5 blocks per tick)
