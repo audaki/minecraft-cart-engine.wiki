@@ -1,3 +1,7 @@
+**This wiki page is only valid up to v3.1.1 and Minecraft 1.21.2**
+
+**This wiki page is only valid up to v3.1.1 and Minecraft 1.21.2**
+
 ### Questions by bcknd
 
 * how many rails do I need to slow the speed?
